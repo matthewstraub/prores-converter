@@ -80,7 +80,7 @@
     "superjson": "^1.13.3",
     "tailwind-merge": "^3.3.1",
     "tailwindcss-animate": "^1.0.7",
-    "uuid": "^13.0.0",
+    "uuid": "^14.0.0",
     "vaul": "^1.1.2",
     "wouter": "^3.3.5",
     "zod": "^4.6.6"
@@ -103,7 +103,7 @@
     "drizzle-kit": "^0.31.4",
     "electron": "^42.11.16",
     "electron-builder": "^26.8.1",
-    "esbuild": "^0.25.0",
+    "esbuild": "^0.28.1",
     "ffmpeg-static": "^5.3.0",
     "ffprobe-static": "^3.1.0",
     "pnpm": "^10.34.5",
